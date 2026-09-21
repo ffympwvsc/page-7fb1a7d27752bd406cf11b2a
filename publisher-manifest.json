@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ae7e05a65514ee4f4152cf99",
+  "owner": "ffympwvsc",
+  "repo": "page-7fb1a7d27752bd406cf11b2a",
+  "title": "爱探索",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7fb1a7d27752bd406cf11b2a",
+      "a": "爱探索",
+      "b": "2027官方最新地址导航",
+      "entity": "爱探索",
+      "brand": "爱探索",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3b9c28bbf6ce411d236913378114130ea8946d8ad2fab8390264fe81ce90dac6",
+      "content": {
+        "primary_entity": "爱探索",
+        "keyword1": "爱探索",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定海外网络连接的用户，提供多档订阅与多平台客户端配置支持。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速；团队版每月 1000GB、20 台设备，适合小型团队协同。按年付费分别为 ¥150、¥350、¥850，可根据实际用量与设备数量灵活选择。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择合适订阅",
+          "AI_HERO_INTRO": "爱探索是面向跨境访问场景的海外加速服务。通过合理选择基础版、旗舰版或团队版套餐，并搭配适合设备的客户端，可以获得与之匹配的流量和在线设备数。",
+          "AI_VISUAL_TITLE": "爱探索海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按年付费更省月均成本",
+          "AI_HIGHLIGHT_3": "多端客户端按设备选择",
+          "AI_FEATURES_INTRO": "从流量、设备与周期三个角度了解订阅。",
+          "AI_FEATURES_TITLE": "订阅要点",
+          "AI_FEATURE_TITLE_1": "流量匹配",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按日常用量选择。",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，覆盖手机与电脑组合。",
+          "AI_FEATURE_TITLE_3": "周期与成本",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付分别为 ¥150、¥350、¥850，适合长期使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统的客户端安装与订阅导入方式各有差异，按设备选择再参照文档配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量浏览，旗舰版适合多设备与流媒体，团队版兼顾大流量与多人使用。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_GUIDE_INTRO": "先选服务，再核对设备，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "结合流量与设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与在线数量，避免超出套餐允许的设备数。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅信息，完成节点选择与连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，畅快连接",
+          "AI_CLOSING_TEXT": "根据日常流量和设备数量挑选合适档位，即可开始配置使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "爱探索三档方案怎么选？",
+          "AI_FAQ_ANSWER_1": "先看设备数量：1 到 3 台选基础版，4 到 5 台选旗舰版，6 到 20 台选团队版。再看每月流量：100GB 以内基础版可用，300GB 左右选旗舰版，1000GB 以内选团队版。",
+          "AI_FAQ_QUESTION_2": "订阅可以在多台设备同时使用吗？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出在线设备数量时，需要先断开部分设备再连接新设备。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按 ¥15、¥35、¥85 每月计费，灵活无长期绑定；年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月计费更优惠。",
+          "AI_FAQ_QUESTION_4": "如何在设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先安装对应设备的客户端，再从客户端中导入订阅信息。不同系统的客户端导入方式略有差异，参照对应客户端文档操作即可。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线是什么？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线节点，针对游戏与实时应用做了加速优化。团队版提供 VIP 专属高带宽节点与定制路由，适合更高并发场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "saxzptn.cn",
+    "host": "saxzptn.cn"
+  },
+  "file_hashes": {
+    "index.html": "ca143e82af339b11054bd57dc910a4fddb7383af8d7f87c9529d1f4d3551ff28",
+    "sitemap.xml": "b6229172bc458cd3915cb6458d93c53096ccf74feb8b741249da62c228a5d90f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "14cb9240cad70fcfccf251c74ba16ac2c9c82c3864fdb061bc60d7ecf0933d0d",
+    "robots.txt": "0456d12991d0734a990d9164cd8815fecdb9712789c0d2dcc930aee8d163e5bf",
+    "952ab2ab18a995f29869378a7553c077.txt": "3df818afab359918112c246bf4fc2c2c2cc47726bd74de8ee017f1e2387d9451"
+  },
+  "revision": "b70c0e63d7b9745c9ae371e2e367e41166b311f3a16573ff1eee6d7a06365f1e"
+}
